@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rewind</title>
+<link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Aref+Ruqaa:wght@400&family=Cairo:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="cam"><div class="stage" id="stage">
+ <canvas id="ec"></canvas>
+ <div class="lighter" id="lighter">
+  <svg viewBox="0 0 60 110" aria-hidden="true">
+   <defs>
+    <linearGradient id="ch" x1="0" x2="1"><stop offset="0" stop-color="#4c515a"/><stop offset=".12" stop-color="#c9ced6"/><stop offset=".3" stop-color="#f6f8fa"/><stop offset=".47" stop-color="#8d949e"/><stop offset=".64" stop-color="#d6dae0"/><stop offset=".86" stop-color="#737984"/><stop offset="1" stop-color="#41454e"/></linearGradient>
+    <linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".25"/><stop offset=".12" stop-color="#000" stop-opacity="0"/><stop offset=".85" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="ins" x1="0" x2="1"><stop offset="0" stop-color="#3d4148"/><stop offset=".3" stop-color="#b6bbc3"/><stop offset=".55" stop-color="#6c727b"/><stop offset="1" stop-color="#34383f"/></linearGradient>
+   </defs>
+   <rect x="13" y="14" width="34" height="34" rx="2" fill="url(#ins)"/>
+   <g fill="#16171a"><circle cx="21" cy="24" r="1.7"/><circle cx="30" cy="24" r="1.7"/><circle cx="39" cy="24" r="1.7"/><circle cx="21" cy="32" r="1.7"/><circle cx="30" cy="32" r="1.7"/><circle cx="39" cy="32" r="1.7"/><circle cx="21" cy="40" r="1.7"/><circle cx="30" cy="40" r="1.7"/><circle cx="39" cy="40" r="1.7"/></g>
+   <rect x="13" y="12" width="34" height="3" rx="1.5" fill="#9aa0a9"/>
+   <circle cx="21" cy="8" r="6" fill="#2a2b2e" stroke="#a9aeb6" stroke-width="1"/><path d="M15.5 8h11M21 2.5v11M17 4l8 8M25 4l-8 8" stroke="#6b6e75" stroke-width=".8"/>
+   <rect x="6" y="46" width="48" height="62" rx="6" fill="url(#ch)"/><rect x="6" y="46" width="48" height="62" rx="6" fill="url(#sh)"/>
+   <rect x="6" y="46" width="48" height="3.5" rx="1.5" fill="#3a3d44" opacity=".7"/>
+   <path d="M12 62l30 30M20 58l28 28M10 74l22 22" stroke="#fff" stroke-opacity=".12" stroke-width=".6"/>
+  </svg><i id="nz"></i>
+ </div>
+</div></div>
+<canvas id="fx"></canvas>
+<div class="vig"></div><div class="grain"></div><div class="scan"></div>
+<div class="cap" id="cap"></div><div class="rwl" id="rwl">REWIND ◀️◀️</div>
+<div id="signature">SOME THINGS ARE WORTH REMEMBERING</div>
+<section id="reveal" aria-label="A message revealed after the paper burns">
+  <div class="reveal-inner">
+    <div class="reveal-kicker">A LITTLE SURPRISE</div>
+    <div class="reveal-heart" aria-hidden="true">♥️</div>
+    <div class="reveal-line"></div>
+    <div class="reveal-title">فيه حاجات… حتى النار مش بتقدر تمحيها</div>
+    <div class="reveal-sub">وأجمل ذكرى، هي اللي بتفضل عايشة جوانا.</div>
+  </div>
+</section>
+<button id="replay" type="button" aria-label="Replay the animation"><span class="icon">↻</span><span>WATCH AGAIN</span></button>
+<div id="hint">A MOMENT • A MEMORY • FOREVER</div>
+
+<script src="script.js"></script>
+</body>
+</html>
